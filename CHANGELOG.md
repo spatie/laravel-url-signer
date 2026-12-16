@@ -2,6 +2,16 @@
 
 All notable changes to `laravel-url-signer` will be documented in this file.
 
+## 3.3.1 - 2026-12-16
+
+### What's Changed
+
+* Document the existing `UrlSigner::sign()` and `UrlSigner::validate()` facade methods so PHPStan and IDEs recognize their signatures, including the default expiration and custom signature key. By @helmipradita in https://github.com/spatie/laravel-url-signer/pull/67, fixing https://github.com/spatie/laravel-url-signer/issues/66 reported by @dragermrb.
+
+This patch changes PHPDoc only; URL signing and validation behavior are unchanged. Other changes since 3.3.0 are limited to CI, documentation, and the changelog.
+
+**Full Changelog**: https://github.com/spatie/laravel-url-signer/compare/3.3.0...3.3.1
+
 ## 3.3.0 - 2026-02-22
 
 Add Laravel 13.x support
